@@ -1,6 +1,6 @@
 cask "airlock-companion" do
-  version "0.2.19"
-  sha256 "e928a7abe2ebe429c5521aef8e71960602236097b661f0312a5663935e8a1e99"
+  version "0.2.20"
+  sha256 "5ac9bbf08ee368918ae33aaea00c7d278fe4c667e1cfc2aad83f8861f7c05a38"
 
   url "https://github.com/airlock-dev/airlock/releases/download/companion-v#{version}/AirlockCompanion.zip",
       verified: "github.com/airlock-dev/airlock/"
